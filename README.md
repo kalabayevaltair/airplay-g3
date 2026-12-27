@@ -18,7 +18,7 @@ make host-release     # Optimized stripped x86_64 binary (build/release/airplay-
 make aarch64-release  # Optimized stripped aarch64 glibc binary (build/aarch64/airplay-g3)
 ```
 
-For DJI Goggles 3 (Android Bionic `/system/lib64/libc.so`), use the fully static `aarch64` build from the `v0.1.0` Release (`airplay-g3-static`, 795 KiB, SHA-256 `1564dff1451530c533972f8033689fec1eb3ccce7e0cd96bc371cc87dc0dff65`).
+For DJI Goggles 3 (Android Bionic `/system/lib64/libc.so`), use the prebuilt fully static `aarch64` binary at `dist/airplay-g3-static` (795 KiB, SHA-256 in `dist/airplay-g3-static.sha256`: `1564dff1451530c533972f8033689fec1eb3ccce7e0cd96bc371cc87dc0dff65`).
 
 ## Limitations
 - **Video-only MVP**: audio streams (`type: 96`) are drained to a UDP blackhole so Bluetooth headphones can stay paired to the iPhone.
